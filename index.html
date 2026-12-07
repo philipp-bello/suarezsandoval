@@ -6,6 +6,7 @@
 <meta name="format-detection" content="telephone=no">
 <title>Suárez Sandoval Abogados · Chillán</title>
 <meta name="description" content="Suárez Sandoval Abogados. Causas civiles, laborales, administrativas y de cobranza en Chillán.">
+<link rel="canonical" href="https://suarezsandoval.cl/">
 <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Crect width='64' height='64' rx='14' fill='%232D5A47'/%3E%3Ctext x='32' y='49' font-family='Georgia,serif' font-size='48' text-anchor='middle' fill='%23F4F3EF'%3E%C2%A7%3C/text%3E%3C/svg%3E">
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
@@ -40,6 +41,11 @@
   footer { border-top: 1px solid var(--linea); }
   footer div { max-width: 1120px; margin: 0 auto; padding: 24px 40px; display: flex; justify-content: space-between; gap: 12px 32px; flex-wrap: wrap; font-size: 14px; color: var(--gris); }
   @media (max-width: 600px) { main { padding: 56px 24px 40px; gap: 24px; } footer div { padding: 20px 24px; } }
+  .wa { position: fixed; right: 24px; bottom: 24px; z-index: 10; width: 56px; height: 56px; border-radius: 50%; background: #25D366; color: #fff; display: flex; align-items: center; justify-content: center; box-shadow: 0 4px 14px rgba(0,0,0,.18); transition: transform .15s ease; }
+  .wa:hover { color: #fff; transform: scale(1.06); }
+  .wa svg { width: 30px; height: 30px; fill: currentColor; }
+  @media (max-width: 600px) { .wa { right: 16px; bottom: 16px; } }
+  @media print { .wa { display: none; } }
 </style>
 </head>
 <body>
@@ -103,5 +109,8 @@
       <a href="tel:+56953696811">+56 9 5369 6811</a>
     </div>
   </footer>
+  <a class="wa" href="https://wa.me/56953696811?text=Hola%2C%20quisiera%20hacer%20una%20consulta." target="_blank" rel="noopener" aria-label="Escribir por WhatsApp">
+    <svg viewBox="0 0 32 32" aria-hidden="true"><path d="M16.04 3C8.86 3 3.03 8.82 3.03 16c0 2.3.6 4.54 1.74 6.52L3 29l6.65-1.74A12.95 12.95 0 0 0 16.04 29C23.2 29 29 23.18 29 16S23.2 3 16.04 3Zm0 23.8c-1.95 0-3.86-.52-5.53-1.52l-.4-.24-3.95 1.03 1.05-3.85-.26-.4A10.77 10.77 0 0 1 5.2 16c0-5.97 4.86-10.82 10.84-10.82 5.97 0 10.8 4.85 10.8 10.82 0 5.97-4.83 10.8-10.8 10.8Zm5.93-8.1c-.33-.16-1.93-.95-2.23-1.06-.3-.11-.52-.16-.73.16-.22.33-.84 1.06-1.03 1.27-.19.22-.38.25-.7.08-.33-.16-1.38-.5-2.62-1.6-.97-.87-1.62-1.93-1.81-2.26-.19-.33-.02-.5.14-.67.15-.15.33-.38.49-.57.16-.19.22-.33.33-.54.11-.22.05-.41-.03-.57-.08-.16-.73-1.77-1-2.42-.27-.64-.54-.55-.73-.56h-.62c-.22 0-.57.08-.87.41-.3.33-1.14 1.11-1.14 2.72 0 1.6 1.17 3.15 1.33 3.37.16.22 2.3 3.5 5.56 4.91.78.34 1.39.54 1.86.69.78.25 1.49.21 2.05.13.63-.09 1.93-.79 2.2-1.55.27-.76.27-1.41.19-1.55-.08-.13-.3-.21-.62-.38Z"/></svg>
+  </a>
 </body>
 </html>
