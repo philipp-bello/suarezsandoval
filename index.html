@@ -8,6 +8,14 @@ j=d.createElement(s),dl=l!='dataLayer'?'&l='+l:'';j.async=true;j.src=
 'https://www.googletagmanager.com/gtm.js?id='+i+dl;f.parentNode.insertBefore(j,f);
 })(window,document,'script','dataLayer','GTM-TVCBZ65Q');</script>
 <!-- End Google Tag Manager -->
+<!-- Google tag (gtag.js) · Google Ads -->
+<script async src="https://www.googletagmanager.com/gtag/js?id=AW-18621263115"></script>
+<script>
+  window.dataLayer = window.dataLayer || [];
+  function gtag(){dataLayer.push(arguments);}
+  gtag('js', new Date());
+  gtag('config', 'AW-18621263115');
+</script>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <meta name="format-detection" content="telephone=no">
@@ -130,6 +138,9 @@ j=d.createElement(s),dl=l!='dataLayer'?'&l='+l:'';j.async=true;j.src=
              : h.indexOf('mailto:') === 0 ? 'email_click'
              : h.indexOf('tel:') === 0 ? 'phone_click' : null;
       if (ev) { window.dataLayer = window.dataLayer || []; window.dataLayer.push({ event: ev, link_url: h }); }
+      if (ev === 'whatsapp_click' && typeof gtag === 'function') {
+        gtag('event', 'conversion', { send_to: 'AW-18621263115/lSL1CODLv8cdEIvap69F', transport_type: 'beacon' });
+      }
     });
   </script>
 </body>
